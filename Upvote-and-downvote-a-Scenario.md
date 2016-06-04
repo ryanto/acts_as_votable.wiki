@@ -3,7 +3,7 @@
 ### find the model to which up voting and down voting to be applied
 if we have the model Post model
     class Post < ApplicationRecord
-      acts_as_votable
+    acts_as_votable
     end
 ### Update the routes
 now we need to update the routes 
