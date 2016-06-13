@@ -1,5 +1,13 @@
 ##  Steps
 ### install the Gem
+
+    gem install acts_as_votable
+
+### Do the migration using the votable migration helper
+
+    rails generate acts_as_votable:migration
+    rake db:migrate
+
 ### find the model to which up voting and down voting to be applied
 if we have the model Post model
     
