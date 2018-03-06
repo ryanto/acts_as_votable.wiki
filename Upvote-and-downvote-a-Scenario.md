@@ -24,7 +24,6 @@ now we need to update the routes
      end
     end
 ### create 2 custom methods
-
     def upvote
      @post.upvote_by current_user
      redirect_to @post
@@ -34,6 +33,8 @@ now we need to update the routes
      @post.downvote_by current_user
      redirect_to @post
     end
+**Note:** You probably want to add these two methods to your `before_action` callback. If you're using CanCanCan, you may want to add these upvote and downvote methods there too.
+
 ### Now we need to update the views
 
     <%=link_to like_post_path(@post), method: :put, class: 'btn btn-default btn-sm' do %>
