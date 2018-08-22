@@ -1,8 +1,9 @@
 # Extra checks for an upvote
 
 This controller code will check if the user has already voted and will check if the user is voting for their own posted "movie". I used "movie" as a placeholder for what I had so the wording may be a little clunky, but this would obviously be better checks for a post since you might not want users voting for their own post. I also put in flash messages letting the user know what's going on. 
-  
- `  # Begin - Acts_as_votable Controller methods for movies.
+ 
+```ruby
+    # Begin - Acts_as_votable Controller methods for movies.
     # Begin - Sets up upvote method.
     def upvote 
       # Before action that Finds movie.
@@ -28,4 +29,5 @@ This controller code will check if the user has already voted and will check if 
         flash[:alert] = "You cannot upvote your own movie."
         redirect_to  movies_path
       end  # End - If statement to check for user voting on their own movie or not.
-    end   # End - Sets up upvote method. `
+    end   # End - Sets up upvote method. 
+```
