@@ -1,4 +1,4 @@
-## Source credit Youtube video: [Superails: Ruby on Rails #16 Gem acts_as_votable](https://youtu.be/gbbGhBUBftE):
+## Source credit to Youtube video: [Superails: Ruby on Rails #16 Gem acts_as_votable](https://youtu.be/gbbGhBUBftE):
 
 ## Final result:
 
